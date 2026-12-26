@@ -2,7 +2,7 @@
 reference: '3049'
 entity_type: person
 names:
-- text: "‘ABD AL-RAHMAN MUHAMMAD MUSTAFA AL-QADULI"
+- text: "‘ABD AL-RAHMAN MOHAMMAD MUSTAFA ABD AL-QADER QADDU AL SHAYKHLAR"
   name_type: Primary Name
   script: Latn
 - text: "‘Abd al-Rahman Muhammad Mustafa Shaykhlari"
@@ -53,13 +53,85 @@ names:
   name_type: Alias
   script: Latn
   alias_strength: Strong
-additional_info: Senior Islamic State in Iraq and the Levant (ISIL), listed as Al-Qaida
-  in Iraq (AQI) (Qde.115), official.Reportedly killed in Syria in 2016. Previously
-  served as a representative of AQI to Al-Qaida (Qde.004) senior leadership in Pakistan.
+- text: عبد الرحمن محمد مصطفى عبد القادر قدو أل شيخلار
+  name_type: Original Script
+  script: Arab
+- text: "‘Abd al-Rahman Muhammad Mustafa Al-Qaduli"
+  name_type: Alias
+  script: Latn
+  alias_strength: Strong
+- text: Abu Ala’a
+  name_type: Alias
+  script: Latn
+  alias_strength: Weak
+- text: Abu Eman
+  name_type: Alias
+  script: Latn
+  alias_strength: Weak
+- text: Hajji Eman
+  name_type: Alias
+  script: Latn
+  alias_strength: Weak
+- text: Sayyid Dakhil
+  name_type: Alias
+  script: Latn
+  alias_strength: Weak
+- text: Abu Zaynab
+  name_type: Alias
+  script: Latn
+  alias_strength: Weak
+- text: Hajji Taha
+  name_type: Alias
+  script: Latn
+  alias_strength: Weak
+- text: Abdallah Rashid al-Baghdadi
+  name_type: Alias
+  script: Latn
+  alias_strength: Weak
+- text: Abu Hasan Qardash
+  name_type: Alias
+  script: Latn
+  alias_strength: Weak
+- text: Abu Ala’a Al-Anbari
+  name_type: Alias
+  script: Latn
+  alias_strength: Weak
+- text: Abu Suhayb al-Iraqi
+  name_type: Alias
+  script: Latn
+  alias_strength: Weak
+- text: Abu Mus’ab al-Shami
+  name_type: Alias
+  script: Latn
+  alias_strength: Weak
+- text: Abu Ala al-Durr al-Islam
+  name_type: Alias
+  script: Latn
+  alias_strength: Weak
+- text: Abu Ubayda
+  name_type: Alias
+  script: Latn
+  alias_strength: Weak
+- text: Abu Alaa al-Afri
+  name_type: Alias
+  script: Latn
+  alias_strength: Weak
+- text: Haji Imam
+  name_type: Alias
+  script: Latn
+  alias_strength: Weak
+address: Hay Al-Wahda Neighborhood, Tall 'Afar, Ninawa
+additional_info: 'QDi.339. He was a senior member of Al-Qaida (QDe.004), serving as
+  the representative of AQI to Al-Qaida’s (QDe.004) senior leadership in Pakistan.  He
+  later joined and pledged allegiance to Islamic State in Iraq and the Levant (ISIL),
+  listed as Al-Qaida in Iraq (AQI) (QDe.115), as a senior official. Reportedly killed
+  in Syria on 24 March 2016. His mother is Fatema Ya’qub Ibrahim. Review concluded
+  on: 4 Dec. 2019, 30 Oct. 2023, 2 Nov. 2026.'
 sanction:
-  listing_information: Listed on 23 Sep. 2014 (amended 6 Dec 2019, 14 Dec. 2023)
+  listing_information: Listed on 23 Sep. 2014 (amended 6 Dec 2019, 14 Dec. 2023, 10
+    Dec. 2026)
   committees: 1267 (ISIL (Da'esh) and Al-Qaida)
-  control_date: '2026-02-20'
+  control_date: '2026-12-17'
   instrument: Charter of the United Nations (Sanctions—ISIL (Da’esh) and Al-Qaida)
     Regulations 2008
   targeted_financial_sanction: true

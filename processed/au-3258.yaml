@@ -13,17 +13,21 @@ names:
   name_type: Alias
   script: Latn
   alias_strength: Strong
-additional_info: 'Germany national identity card number 5802098444, issued in Bonn,
-  Germany (on 15 Apr. 2010, expired on 14 Apr. 2016). German foreign terrorist fighter
-  for Islamic State in Iraq and the Levant, listed as Al-Qaida in Iraq (QDe.115).
-  Physical description: eye colour: brown; hair colour: black; height: 178 cm; weight:
-  80 kg. European arrest warrant issued by the investigating judge of the German Federal
-  Supreme Court on 13 Aug. 2014. Review pursuant to Security Council resolution 2610
-  (2021) was concluded on 8 November 2022.'
+address: Iraq
+additional_info: 'QDi.403. Germany national identity card number 5802098444, issued
+  in Bonn, Germany (on 15 Apr. 2010, expired on 14 Apr. 2016). German foreign terrorist
+  fighter for Islamic State in Iraq and the Levant, listed as Al-Qaida in Iraq (QDe.115).
+  Detained in Syria before being transferred to Iraq in early 2026, where he remains
+  in detention. Physical description: eye colour: brown; hair colour: black; height:
+  178 cm; weight: 80 kg. European arrest warrant issued by the investigating judge
+  of the German Federal Supreme Court on 13 Aug. 2014. Review pursuant to Security
+  Council resolution 2610 (2021) was concluded on 8 November 2022 and again 2 November
+  2026.'
 sanction:
-  listing_information: 'Listed on: 16 Jun. 2017'
+  listing_information: 'Listed on: 16 Jun. 2017 ( amended on 8 Nov. 2022, 10 Dec.
+    2026)'
   committees: 1267 (ISIL (Da'esh) and Al-Qaida)
-  control_date: '2026-02-20'
+  control_date: '2026-12-17'
   instrument: Charter of the United Nations (Sanctions—ISIL (Da’esh) and Al-Qaida)
     Regulations 2008
   targeted_financial_sanction: true

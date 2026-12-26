@@ -35,11 +35,13 @@ additional_info: 'Passport no.:  a) Qatari passport number 01020802 b) Qatari pa
   Qatar number 01538029 (expires 14 Mar. 2025) Qatar-based facilitator who provides
   financial services to, or in support of, Al-Qaida (QDe.004). Review pursuant to
   Security Council resolution 2253 (2015) was concluded on 21 Feb. 2019. Review pursuant
-  to Security Council resolution 2610 (2021) was concluded on 8 November 2022.'
+  to Security Council resolution 2610 (2021) was concluded on 8 November 2022 and
+  again on 2 November 2026.'
 sanction:
-  listing_information: 'Listed on: 21 Sep. 2015 (amended on 1 May 2019, 23 March 2023)'
+  listing_information: 'Listed on: 21 Sep. 2015 (amended on 1 May 2019, 23 March 2023,
+    20 November 2026)'
   committees: 1267 (ISIL (Da'esh) and Al-Qaida)
-  control_date: '2026-02-20'
+  control_date: '2026-12-10'
   instrument: Charter of the United Nations (Sanctions—ISIL (Da’esh) and Al-Qaida)
     Regulations 2008
   targeted_financial_sanction: true
